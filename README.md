@@ -181,9 +181,9 @@ The analysis can help businesses understand:
 Myntra-Sales-Analysis/
 │
 ├── 📊 Sales_data_myntra_4.xlsx
-│
+│https://github.com/stej07033/Myntra_Sales/blob/main/Sales_data_myntra%204.xlsx
 ├── 📷 Dashboard.png
-│
+│https://github.com/stej07033/Myntra_Sales/blob/main/Sales_data_myntra%204.xlsx
 └── 📄 README.md
 ```
 
