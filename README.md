@@ -192,11 +192,9 @@ Myntra-Sales-Analysis/
 ## 🖥️ Dashboard Preview
 
 > Add your final Excel dashboard screenshot here.
-
-```markdown
+markdown
 <img width="982" height="718" alt="Screenshot 2026-08-22 205105" src="https://github.com/user-attachments/assets/eb9819e2-9bfc-4da4-9eee-767f74ee0a70" />
 
-```
 
 ---
 
