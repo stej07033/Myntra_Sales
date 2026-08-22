@@ -195,6 +195,16 @@ Myntra-Sales-Analysis/
 markdown
 <img width="982" height="718" alt="Screenshot 2026-08-22 205105" src="https://github.com/user-attachments/assets/eb9819e2-9bfc-4da4-9eee-767f74ee0a70" />
 
+** KPI
+
+<img width="1239" height="560" alt="Screenshot 2026-08-22 205146" src="https://github.com/user-attachments/assets/cb251d80-c22e-4f0d-8424-2a4f1904dfdd" />
+
+<img width="1040" height="652" alt="Screenshot 2026-08-22 205203" src="https://github.com/user-attachments/assets/e3d1c8d6-5e70-4f04-9476-8b0b5e8bc85e" />
+
+<img width="997" height="692" alt="Screenshot 2026-08-22 205218" src="https://github.com/user-attachments/assets/bc319824-d691-42ee-818a-d763e2131906" />
+
+<img width="883" height="487" alt="Screenshot 2026-08-22 205239" src="https://github.com/user-attachments/assets/5345f7e5-a32d-4877-acfb-c88f5fdb784b" />
+
 
 ---
 
