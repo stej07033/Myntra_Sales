@@ -1,5 +1,8 @@
 # 🛍️ Myntra Sales Data Analysis Dashboard
 
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/ae137a26-b088-43c2-88f3-f85ad8d6377e" />
+
+
 ## 📊 Project Overview
 
 This project analyzes **52,120 Myntra fashion product records** to identify pricing trends, discounts, customer ratings, brand performance, and product-level insights.
